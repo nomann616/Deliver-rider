@@ -1,0 +1,6 @@
+{
+  "name": "Financial Spreadsheet and Work Log",
+  "description": "A scrollable spreadsheet tracker for financial details, daily work logs with automatic Day Off detection, summary charts, and integrated AI habit insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
